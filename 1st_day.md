@@ -30,7 +30,7 @@ QENUを以下のように起動すれば、hello, worldが表示される。
 
 ここまでの内容を、 
 
-a8cff16d91fc1c2eb039b8671e3209d1165f5932
+https://github.com/horie-t/Aomushi/commit/a8cff16d91fc1c2eb039b8671e3209d1165f5932
 
 でコミット。
 
