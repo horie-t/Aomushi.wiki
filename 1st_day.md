@@ -53,5 +53,19 @@ naskの、DBはGASの.byte、RESBは、.skipに相当するので、読み替え
 helloos2.imgで、QENUを起動してみると、最初と同じように動く。
 
 ここまでを、
+
 https://github.com/horie-t/Aomushi/commit/e08010f2bde43c0444a2777fd2b334947a11b0a6
+
+にコミット。
+
+## もうちょっと書きなおしてみる。
+
+helloos.sを書きなおしてみる。
+
+文字列には.ascii、DDは.intに置き換えて、アドレス指定で0x00で埋めるのは、.orgで行う。
+
+ここまでを、
+
+https://github.com/horie-t/Aomushi/commit/99715f53ac5a1a25a6a4ac63c9782770f8b0be4f
+
 にコミット。
