@@ -27,3 +27,9 @@ QENUを以下のコマンドでインストール
 QENUを以下のように起動すれば、hello, worldが表示される。
 
     $ qemu-system-i386 -fda helloos.img -boot a
+
+ここまでの内容を、 a8cff16d91fc1c2eb039b8671e3209d1165f5932 でコミット。
+
+## アセンブラ初体験
+
+naskの、DBはGASの.byte、RESBは、.skipに相当するので、読み替えて、helloos.sファイルを作成。
