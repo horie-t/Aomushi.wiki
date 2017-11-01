@@ -37,3 +37,21 @@ https://github.com/horie-t/Aomushi/commit/a8cff16d91fc1c2eb039b8671e3209d1165f59
 ## アセンブラ初体験
 
 naskの、DBはGASの.byte、RESBは、.skipに相当するので、読み替えて、helloos.sファイルを作成。
+
+テキスト・エディタで16進数を入力するのは面倒なので、作成済みのimgファイルを使って、以下のようにファイルを作成。
+
+    $ od -An -t x1 helloos.img | perl -pe 's/(\w+)/0x$1,/g' | perl -pe 's/^(.*),$/\t.byte$1/' > helloos.s
+
+その後、アセンブルの出力形式をUnixの実行ファイルのEFL形式ではなく、バイナリ形式で出力させたいので、以下の内容のbinary.ld リンカ・スクリプト・ファイルを作成する。
+
+    OUTPUT_FORMAT("binary")
+
+その後、アセンブルを以下のようにして行う。
+
+    $ gcc -nostdlib helloos.s -o helloos2.img -T binary.ld
+
+helloos2.imgで、QENUを起動してみると、最初と同じように動く。
+
+ここまでを、
+https://github.com/horie-t/Aomushi/commit/e08010f2bde43c0444a2777fd2b334947a11b0a6
+にコミット。
