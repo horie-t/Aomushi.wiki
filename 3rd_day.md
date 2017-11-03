@@ -45,3 +45,31 @@ https://github.com/horie-t/Aomushi/commit/e05a05f3427e7a9afe6187bbbe069b3be7b0bd
 https://github.com/horie-t/Aomushi/commit/97b4f770c54dba58c8384fe12fd6681c84cf9f98
 
 にコミット。
+
+## OS本体を書き始める
+
+haribote.nasの代わりに、aomushi.sファイルを作って、「OS本体？」の中身を記載。
+Makefileを修正して、haribote.sysの代わりに、aomushi.sysファイルをアセンブルする。
+sysファイルの書き込みは、mountコマンドを使って、imgファイルをマウントして、cpで書き込む。
+mountコマンドを使う影響で、makeの実行時に、以下のようにsudoを使う必要がある。
+
+    $ sudo make
+
+OS自作本だと、sysファイルの中身は、0x004200に書き込まれているが、bviで確認すると0x4400に書き込まれている。
+(mformatを使った影響みたい)
+
+ここまでの内容を
+
+https://github.com/horie-t/Aomushi/commit/1345d314b39ddda53f373f31a7fc2a40b41181f0
+
+にコミット
+
+# ブートセクタからOS本体を実行させてみる。
+
+ipl.sを書き換えて、aomushi.sysの位置にジャンプするようにする。
+
+ここまでの内容を、
+
+https://github.com/horie-t/Aomushi/commit/96dae8578df61877295cf94d889dfdc20ffb371a
+
+にコミット。
