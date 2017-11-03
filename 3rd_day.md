@@ -73,3 +73,17 @@ ipl.sを書き換えて、aomushi.sysの位置にジャンプするようにす�
 https://github.com/horie-t/Aomushi/commit/96dae8578df61877295cf94d889dfdc20ffb371a
 
 にコミット。
+
+# OS本体を実行させてみる。
+
+* ipl10.sにファイル名を変更して、読み込んだシリンダ数をメモリに書き込むように
+* aomushi.sを修正して、画面のモードを切り替えるように
+
+してみる。
+
+ここまでの内容を、
+
+https://github.com/horie-t/Aomushi/commit/6c71b47e89e74b5fcb40fe28cbd0e06fdd8dc6e2
+
+にコミット。
+
