@@ -99,7 +99,9 @@ https://github.com/horie-t/Aomushi/commit/6e03203829cd895fdb883199e02ec64159a829
 
 ## C言語導入
 
-Linux環境で、OS自作入門をやっている人は、ここで脱落している人が多いみたい。
+Linux環境で、naskを使わずにOS自作入門をやっている人は、ここで脱落している人が多いみたい。
 
-[『30日でできる！OS自作入門』のメモの「.hrb実行形式」](https://vanya.jp.net/os/haribote.html#hrb) のリンカスクリプトを参考にやればいいみたい。
+[『30日でできる！OS自作入門』のメモの「.hrb実行形式」](https://vanya.jp.net/os/haribote.html#hrb) のリンカスクリプトを参考にやればいいみたい。(Akitsushima Designの[『30日でできる！OS自作入門』をLinuxでやってみる 3.2日目](https://syusui.tumblr.com/post/110447016498/30%E6%97%A5%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8Bos%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80%E3%82%92linux%E3%81%A7%E3%82%84%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B-32%E6%97%A5%E7%9B%AE)でも参考にしている)
+
+「プログラムの森」の[30日でできる！OS自作入門　〜3日目-その2〜](http://oslite.ky-3.net/30%E6%97%A5%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/30%E6%97%A5%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8B%EF%BC%81os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80%E3%80%80%E3%80%9C3%E6%97%A5%E7%9B%AE-%E3%81%9D%E3%81%AE2%E3%80%9C) でも、苦労しているみたい。
 
