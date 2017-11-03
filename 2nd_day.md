@@ -38,3 +38,18 @@ https://github.com/horie-t/Aomushi/commit/b6a44352be55936feda043af9b2dbd92c22dfc
 
 にコミット
 
+## Makefileの作成
+
+Makefileを作成する。これで、フロッピー・イメージの作成、OSの起動が、ソース・ディレクトリに移動してから、以下のようにして行える
+
+    $ make
+    $ make run
+
+ここまでの内容を
+
+https://github.com/horie-t/Aomushi/commit/f64e2f713789c9f43cae3bdd58f2231ae35d322e
+
+にコミット。
+
+リンカスクリプトの書き方が分からなくて、かなり苦労した…
+
