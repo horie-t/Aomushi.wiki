@@ -1,7 +1,20 @@
 # 参考URL
 
+## OS自作入門で、実装してみた人のWebページ
+
 * Cyber Birdの[OS自作入門 onLinux](http://cyberbird.indiesj.com/x86%E3%80%80os%E8%87%AA%E4%BD%9C%E5%85%A5%E9%96%80/)  
 ここのコピーとなってしまわないようにしよう。
 
+## アセンブラ
+
 * Capm Networkの[GAS (The GNU Assembler)](http://capm-network.com/?tag=GAS)  
 GNU Assemblerの文法等を解説。
+
+## リンカ
+
+日本語の入門的な解説が、探し方が悪いせいか少ないみたい。マニュアルを読めってことかな。
+
+* Computexの[リンカスクリプトを理解しよう](https://www.computex.co.jp/article/use_gcc_1.htm)
+
+* GNU [ldのマニュアル](https://sourceware.org/binutils/docs/ld/index.html)
+
