@@ -17,11 +17,11 @@ https://github.com/horie-t/Aomushi/commit/d7367ca3c642fca87bddedc31c09add04186e4
 
 # リトライを追加
 
-ipl.sにリトライ処理を追加。(jabとか比較のインテル形式からの読み替えが地味に負担)
+ipl.sにリトライ処理を追加。
 
 ここまでの内容を、
 
-https://github.com/horie-t/Aomushi/commit/cda6857e7a40ff673577fdb4051d3feab0beffa6
+https://github.com/horie-t/Aomushi/commit/b8c576cfa137b8b17107e47924cc4960cd8a1de4
 
 にコミット。
 
@@ -32,6 +32,16 @@ ipl.sに18回、1セクタ分の読み込みを繰り返す処理を追加。
 
 ここまでの内容を、
 
-https://github.com/horie-t/Aomushi/commit/be21c673de67f3aef8e547daf4734a85e59ef666
+https://github.com/horie-t/Aomushi/commit/e05a05f3427e7a9afe6187bbbe069b3be7b0bd91
+
+にコミット。
+
+## 10シリンダ分の読み込み
+
+10シリンダ分、読み込みを繰り返す処理を追加。
+
+ここまでの内容を、
+
+https://github.com/horie-t/Aomushi/commit/97b4f770c54dba58c8384fe12fd6681c84cf9f98
 
 にコミット。
