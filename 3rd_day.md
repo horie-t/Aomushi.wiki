@@ -15,7 +15,7 @@ https://github.com/horie-t/Aomushi/commit/d7367ca3c642fca87bddedc31c09add04186e4
 
 にコミット。
 
-# リトライを追加
+## リトライを追加
 
 ipl.sにリトライ処理を追加。
 
@@ -25,7 +25,7 @@ https://github.com/horie-t/Aomushi/commit/b8c576cfa137b8b17107e47924cc4960cd8a1d
 
 にコミット。
 
-# 18セクタまでの読み込み
+## 18セクタまでの読み込み
 
 ipl.sに18回、1セクタ分の読み込みを繰り返す処理を追加。
 (18回もディスク読み込み命令を発行するのは、負荷が大きそう)
@@ -64,7 +64,7 @@ https://github.com/horie-t/Aomushi/commit/1345d314b39ddda53f373f31a7fc2a40b41181
 
 にコミット
 
-# ブートセクタからOS本体を実行させてみる。
+## ブートセクタからOS本体を実行させてみる。
 
 ipl.sを書き換えて、aomushi.sysの位置にジャンプするようにする。
 
@@ -74,7 +74,7 @@ https://github.com/horie-t/Aomushi/commit/96dae8578df61877295cf94d889dfdc20ffb37
 
 にコミット。
 
-# OS本体を実行させてみる。
+## OS本体を実行させてみる。
 
 * ipl10.sにファイル名を変更して、読み込んだシリンダ数をメモリに書き込むように
 * aomushi.sを修正して、画面のモードを切り替えるように
@@ -84,6 +84,16 @@ https://github.com/horie-t/Aomushi/commit/96dae8578df61877295cf94d889dfdc20ffb37
 ここまでの内容を、
 
 https://github.com/horie-t/Aomushi/commit/6c71b47e89e74b5fcb40fe28cbd0e06fdd8dc6e2
+
+にコミット。
+
+## 32ビットモードへの準備
+
+aomushi.sを修正して、各種値をメモする。
+
+ここまでの内容を、
+
+https://github.com/horie-t/Aomushi/commit/6e03203829cd895fdb883199e02ec64159a829a5
 
 にコミット。
 
