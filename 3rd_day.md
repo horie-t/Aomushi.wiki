@@ -15,6 +15,19 @@ https://github.com/horie-t/Aomushi/commit/d7367ca3c642fca87bddedc31c09add04186e4
 
 にコミット。
 
+# リトライを追加
+
+ipl.sにリトライ処理を追加。
+
+ここまでの内容を、
+
+https://github.com/horie-t/Aomushi/commit/b8c576cfa137b8b17107e47924cc4960cd8a1de4
+
+にコミット。
+
+
+
+
 
 
 
