@@ -97,3 +97,9 @@ https://github.com/horie-t/Aomushi/commit/6e03203829cd895fdb883199e02ec64159a829
 
 にコミット。
 
+## C言語導入
+
+Linux環境で、OS自作入門をやっている人は、ここで脱落している人が多いみたい。
+
+[『30日でできる！OS自作入門』のメモの「.hrb実行形式」](https://vanya.jp.net/os/haribote.html#hrb) のリンカスクリプトを参考にやればいいみたい。
+
