@@ -133,3 +133,14 @@ https://github.com/horie-t/Aomushi/commit/078657dbe3a0a06072c159139347fe9aac6834
 
 にコミット。
 
+## HLTする
+
+naskfunc.sファイルを作成する。関数名に_を付ける必要はない。Makefileも修正。
+
+ここまでの内容を、
+
+https://github.com/horie-t/Aomushi/commit/ec1ae5b2b9dc3d7a2c7a38f8b55f67268c430989
+
+にコミット。
+
+これで、やっと3日目を終了。かなり大変だった。
