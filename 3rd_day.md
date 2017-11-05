@@ -129,7 +129,7 @@ mformatの引数に不足があったので修正。(これで、実行ファイ
 
 ここまでの内容を、
 
-https://github.com/horie-t/Aomushi/commit/078657dbe3a0a06072c159139347fe9aac683438
+https://github.com/horie-t/Aomushi/commit/3e1deb176c4a19ba1ef014fc19004e998f2b1d09
 
 にコミット。
 
@@ -138,8 +138,7 @@ https://github.com/horie-t/Aomushi/commit/078657dbe3a0a06072c159139347fe9aac6834
 naskfunc.sファイルを作成する。関数名に_を付ける必要はない。Makefileも修正。
 
 ここまでの内容を、
-
-https://github.com/horie-t/Aomushi/commit/ec1ae5b2b9dc3d7a2c7a38f8b55f67268c430989
+https://github.com/horie-t/Aomushi/commit/8c47d090a69e7ee50a2f758687a7ddbf09bbeba5
 
 にコミット。
 
