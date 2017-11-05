@@ -32,4 +32,8 @@ bootpack.c、naskfunc.sを修正。
 
 https://github.com/horie-t/Aomushi/commit/29d878c8f4c2fa128d7c73728f08068def1cdaba
 
+## 四角形を描く
+
+https://github.com/horie-t/Aomushi/commit/9ccece75ad9327fc590138d6314d8179106ad52d
+
 
