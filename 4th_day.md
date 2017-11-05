@@ -36,4 +36,6 @@ https://github.com/horie-t/Aomushi/commit/29d878c8f4c2fa128d7c73728f08068def1cda
 
 https://github.com/horie-t/Aomushi/commit/9ccece75ad9327fc590138d6314d8179106ad52d
 
+## 仕上げ
 
+https://github.com/horie-t/Aomushi/commit/0844adc053fbedf38d393bfb370441206c6a495a
