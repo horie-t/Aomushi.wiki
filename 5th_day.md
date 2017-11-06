@@ -36,3 +36,16 @@ https://github.com/horie-t/Aomushi/commit/e518c35714b0cf0580b89bf2bd214c418d9909
 うーん。また、独自ツールの出現か・・・
 font/text2c.pl
 と言う、テキストデータから、半角文字のデータのC言語ファイルを生成するPerlスクリプトを作成。
+
+https://github.com/horie-t/Aomushi/commit/a9db94daf543bb3403f2c1bb118b312f95735c43
+
+にコミット。
+
+## 変数の値の表示
+
+printfってva_argマクロを使って実装するのが正しいのだろう。
+けど、実装途中でバグってva_argが上手く動いていないのでは？って疑ってしまって、va_argを使わないようにしてしまった。
+
+https://github.com/horie-t/Aomushi/commit/bd9a0929af4577fad585b6858b13bf374b9b60e0
+
+にコミット。
