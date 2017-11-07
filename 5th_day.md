@@ -55,3 +55,11 @@ https://github.com/horie-t/Aomushi/commit/bd9a0929af4577fad585b6858b13bf374b9b60
 https://github.com/horie-t/Aomushi/commit/795cfa3674233039279fce902b95b5a5ea0a0f4e
 
 にコミット。
+
+## GDTとIDTの初期化
+
+初期化するだけなので、見た目には変化なし。
+
+https://github.com/horie-t/Aomushi/commit/da132a3e792924ef482f4550d08381c91e196ded
+
+にコミット。
