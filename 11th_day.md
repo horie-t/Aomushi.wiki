@@ -8,3 +8,9 @@ OSを作っていると言うよりも、グラフィック・ライブラリを
 https://github.com/horie-t/Aomushi/commit/fbca54a550be9ecc8000426be0dd057f467801f3
 
 にコミット。
+
+## ウィンドウの表示
+
+https://github.com/horie-t/Aomushi/commit/42d76134d29b3599c3b4f266e3675adb3905bffd
+
+にコミット。
