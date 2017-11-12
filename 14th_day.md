@@ -13,5 +13,9 @@ https://github.com/horie-t/Aomushi/commit/02f986ebe554f23c4fba2fd9d7c22074e584d2
 
 ## キー入力
 
+https://github.com/horie-t/Aomushi/commit/b7889f96522bdbf03fa0180c07a1ac75abdd1711
+
+にコミット。
+
 
 
