@@ -20,3 +20,8 @@ https://github.com/horie-t/Aomushi/commit/76ab9b4cda18f1a57200b3a5eb7efc2f933d0c
 
 にコミット。
 
+## Lockキーに対応
+
+https://github.com/horie-t/Aomushi/commit/252feed1f2577165b8550e6e88fa6cbb4c74de31
+
+にコミット。
