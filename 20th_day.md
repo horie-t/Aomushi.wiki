@@ -20,3 +20,9 @@ gccのコンパイル・オプションに-Wl,-Mを付けてみて、アドレ�
 https://github.com/horie-t/Aomushi/commit/b67d2a502dcf7e5602f46cf91fb973c4b494b081
 
 にコミット。
+
+## アプリケーション名を自由にする
+
+https://github.com/horie-t/Aomushi/commit/b93d69cbea556ef8b4f68dc7952572a98db4866d
+
+にコミット。
