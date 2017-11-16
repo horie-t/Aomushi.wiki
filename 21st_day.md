@@ -27,4 +27,13 @@ https://github.com/horie-t/Aomushi/commit/f3177effeafbea491b15d85a2e4013da26d6e9
 
 に、先頭の6バイトを編集した、a.hrbも含めてコミット。
 
-    
+## OSを守ろう(1)
+
+C言語のコードを作成し、コンパイル、FDイメージへの追加を、以下のように実行。
+
+    $ gcc -march=i486 -m32 -nostdlib -o crack1.hrb -T hrb.ld crack1.c
+    $ mcopy -i aomushi.img crack1.hrb ::
+
+https://github.com/horie-t/Aomushi/commit/e603215015df63396abeff6bc093813d4062ac02
+
+に、コミット。
