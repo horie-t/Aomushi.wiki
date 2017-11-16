@@ -37,3 +37,18 @@ C言語のコードを作成し、コンパイル、FDイメージへの追加�
 https://github.com/horie-t/Aomushi/commit/e603215015df63396abeff6bc093813d4062ac02
 
 に、コミット。
+
+## OSを守ろう(2)
+
+ローカルラベルは、Gnu asでは、数値使う、参照する時は、f(forward), b(before)を付けて参照する。
+
+        jne    1f
+    (中略)
+    1:
+        movl   $1*8, %eax
+
+https://github.com/horie-t/Aomushi/commit/8340cac8565b27509a5e469866e6e7e72e70df93
+
+に、コミット。
+
+
