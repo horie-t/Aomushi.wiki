@@ -19,3 +19,9 @@ https://github.com/horie-t/Aomushi/commit/36e2b749c994e5d388f675669ecf1d78c8b057
 https://github.com/horie-t/Aomushi/commit/b7704cebb2e02893ab1bd03a854b2f35ead9da55
 
 に、コミット。
+
+## C言語で文字列表示
+
+https://github.com/horie-t/Aomushi/commit/bfd228c6b137306fef413e9897420a52c22e0d96
+
+に、コミット。
