@@ -21,3 +21,7 @@ https://github.com/horie-t/Aomushi/commit/1b50bb6aaeb1cdb89a15941d23ea9e9a8a77e6
 に、コミット。
 
 ## コンソールを増やす
+
+https://github.com/horie-t/Aomushi/commit/18af0bda2d50cc195b5627b5bbd52d681e902fb8
+
+に、コミット。
