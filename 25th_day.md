@@ -25,3 +25,9 @@ https://github.com/horie-t/Aomushi/commit/1b50bb6aaeb1cdb89a15941d23ea9e9a8a77e6
 https://github.com/horie-t/Aomushi/commit/18af0bda2d50cc195b5627b5bbd52d681e902fb8
 
 に、コミット。
+
+## task_aを消去
+
+https://github.com/horie-t/Aomushi/commit/e41f8a1da6275e6c3967ae22abfa82eb95f6cff9
+
+に、コミット。
