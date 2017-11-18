@@ -14,3 +14,10 @@ https://github.com/horie-t/Aomushi/commit/1ed7cc808bdc55a643d4ee7f38cb3ab5817ff2
 
 に、コミット。
 
+## ウィンドウの初期位置の調整
+
+https://github.com/horie-t/Aomushi/commit/1b50bb6aaeb1cdb89a15941d23ea9e9a8a77e6bb
+
+に、コミット。
+
+## コンソールを増やす
