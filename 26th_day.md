@@ -17,3 +17,15 @@ https://github.com/horie-t/Aomushi/commit/a7aa65404904e7bf7d0fd869e7dc14b41506df
 https://github.com/horie-t/Aomushi/commit/5a24f8a78a0ab643090c1669acc81d4ee2d34baf
 
 に、コミット。
+
+## startコマンド
+
+https://github.com/horie-t/Aomushi/commit/aab81eba89d7f8a47945c154582705072fc97f5c
+
+に、コミット。
+
+## ncstコマンド
+
+https://github.com/horie-t/Aomushi/commit/e5a6dc56e19205736846ebb663a0f097a95f42b6
+
+に、コミット。
