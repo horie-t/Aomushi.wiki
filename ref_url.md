@@ -15,6 +15,9 @@ community.osdev.infoは、 http://oswiki.osask.jp/ に移動している。
 * Capm Networkの[GAS (The GNU Assembler)](http://capm-network.com/?tag=GAS)  
 GNU Assemblerの文法等を解説。
 
+* Gnu as の[マニュアル](https://sourceware.org/binutils/docs/as/index.html)  
+読んでみても、分かんない事が多い。
+
 ## リンカ
 
 日本語の入門的な解説が、探し方が悪いせいか少ないみたい。マニュアルを読めってことかな。
